@@ -1,1 +1,348 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover handcrafted luxury scented candles by Gilded Moon. Made by hand, lit by heart.">
+  <title>Gilded Moon | Handcrafted Luxury Candles</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      background: #f8f5ef;
+      color: #373329;
+    }
+
+    header {
+      padding: 22px 7%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid #e5ded2;
+    }
+
+    .logo {
+      font-size: 27px;
+      letter-spacing: 3px;
+      color: #856d46;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #514838;
+      margin-left: 24px;
+      font-family: Arial, sans-serif;
+      font-size: 13px;
+    }
+
+    .hero {
+      min-height: 530px;
+      padding: 90px 8%;
+      display: flex;
+      align-items: center;
+      background:
+        linear-gradient(90deg, rgba(30,25,19,.68), rgba(30,25,19,.12)),
+        url('https://images.unsplash.com/photo-1603006905003-be475563bc59?w=1800')
+        center/cover;
+      color: white;
+    }
+
+    .hero-content {
+      max-width: 560px;
+    }
+
+    .eyebrow {
+      letter-spacing: 4px;
+      font: 11px Arial, sans-serif;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+
+    .hero h1 {
+      font-size: clamp(42px, 6vw, 72px);
+      font-weight: normal;
+      line-height: 1.12;
+      margin-bottom: 22px;
+    }
+
+    .hero p {
+      font: 15px/1.8 Arial, sans-serif;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 15px 28px;
+      background: #b69a6a;
+      color: white;
+      text-decoration: none;
+      font: 12px Arial, sans-serif;
+      letter-spacing: 1px;
+      border: none;
+      cursor: pointer;
+    }
+
+    section {
+      padding: 75px 8%;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 37px;
+      font-weight: normal;
+      margin-bottom: 15px;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: #817768;
+      font: 13px Arial, sans-serif;
+      margin-bottom: 45px;
+    }
+
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .category {
+      text-align: center;
+    }
+
+    .category img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+    }
+
+    .category h3 {
+      margin-top: 18px;
+      font-size: 21px;
+      font-weight: normal;
+    }
+
+    .products {
+      background: #efe9df;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .product {
+      background: #faf8f3;
+      padding-bottom: 22px;
+      text-align: center;
+    }
+
+    .product img {
+      width: 100%;
+      height: 260px;
+      object-fit: cover;
+    }
+
+    .product h3 {
+      font-size: 20px;
+      font-weight: normal;
+      margin: 18px 0 8px;
+    }
+
+    .product p {
+      font: 13px Arial, sans-serif;
+      color: #817768;
+      margin-bottom: 12px;
+    }
+
+    .price {
+      color: #8c7148;
+      font: 16px Arial, sans-serif;
+      margin-bottom: 18px;
+    }
+
+    .about {
+      text-align: center;
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .about p {
+      font: 15px/2 Arial, sans-serif;
+      color: #72685a;
+    }
+
+    footer {
+      background: #393329;
+      color: #eee5d7;
+      padding: 45px 8%;
+      text-align: center;
+    }
+
+    footer h2 {
+      font-weight: normal;
+      letter-spacing: 3px;
+      margin-bottom: 15px;
+    }
+
+    footer p {
+      font: 12px/2 Arial, sans-serif;
+      color: #d0c4b1;
+    }
+
+    footer a {
+      color: #d9bc89;
+      text-decoration: none;
+    }
+
+    @media(max-width: 700px) {
+      header {
+        flex-direction: column;
+        gap: 18px;
+      }
+
+      nav a {
+        margin: 0 7px;
+        font-size: 11px;
+      }
+
+      .hero {
+        min-height: 470px;
+        padding: 60px 7%;
+      }
+
+      .categories,
+      .product-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .category img,
+      .product img {
+        height: 300px;
+      }
+
+      section {
+        padding: 55px 7%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">GILDED MOON</div>
+    <nav>
+      <a href="#home">HOME</a>
+      <a href="#collections">COLLECTIONS</a>
+      <a href="#products">SHOP</a>
+      <a href="#about">ABOUT</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow">HANDCRAFTED WITH LOVE</div>
+        <h1>Light up your little moments.</h1>
+        <p>
+          Discover the art of handcrafted candles.
+          Thoughtfully designed, beautifully scented
+          and made to bring warmth to your spaces.
+        </p>
+        <a href="#products" class="btn">EXPLORE COLLECTION</a>
+      </div>
+    </section>
+
+    <section id="collections">
+      <h2 class="section-title">Our Collections</h2>
+      <p class="section-subtitle">
+        A little luxury, handcrafted just for you.
+      </p>
+
+      <div class="categories">
+        <div class="category">
+          <img src="https://images.unsplash.com/photo-1602523961358-f9f03dd557db?w=700" alt="Decorative candles">
+          <h3>Floral & Decorative</h3>
+        </div>
+
+        <div class="category">
+          <img src="https://images.unsplash.com/photo-1603006905003-be475563bc59?w=700" alt="Luxury jar candles">
+          <h3>Luxury Jar Candles</h3>
+        </div>
+
+        <div class="category">
+          <img src="https://images.unsplash.com/photo-1603905179139-d6c7e9f6e4a8?w=700" alt="Scented candles">
+          <h3>Dessert & Seasonal</h3>
+        </div>
+      </div>
+    </section>
+
+    <section class="products" id="products">
+      <h2 class="section-title">Featured Creations</h2>
+      <p class="section-subtitle">
+        Explore some of our handcrafted creations.
+      </p>
+
+      <div class="product-grid">
+
+        <div class="product">
+          <img src="https://images.unsplash.com/photo-1603006905003-be475563bc59?w=700" alt="Handcrafted candle">
+          <h3>Signature Candle</h3>
+          <p>Handcrafted with a beautiful fragrance.</p>
+          <div class="price">Price on enquiry</div>
+          <a class="btn" href="https://wa.me/91XXXXXXXXXX">ENQUIRE NOW</a>
+        </div>
+
+        <div class="product">
+          <img src="https://images.unsplash.com/photo-1602523961358-f9f03dd557db?w=700" alt="Decorative candle">
+          <h3>Floral Collection</h3>
+          <p>Artistic candles for special moments.</p>
+          <div class="price">Price on enquiry</div>
+          <a class="btn" href="https://wa.me/91XXXXXXXXXX">ENQUIRE NOW</a>
+        </div>
+
+        <div class="product">
+          <img src="https://images.unsplash.com/photo-1603905179139-d6c7e9f6e4a8?w=700" alt="Luxury scented candle">
+          <h3>Seasonal Collection</h3>
+          <p>Special creations for every celebration.</p>
+          <div class="price">Price on enquiry</div>
+          <a class="btn" href="https://wa.me/91XXXXXXXXXX">ENQUIRE NOW</a>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="about">
+        <h2 class="section-title">Made by hand, lit by heart.</h2>
+        <p>
+          Gilded Moon is a handcrafted candle brand
+          dedicated to creating beautiful pieces that
+          make everyday spaces feel special.
+          Each creation is thoughtfully designed
+          with love, creativity and attention to detail.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <h2>GILDED MOON</h2>
+    <p>Made by hand, lit by heart.</p>
+    <p>Follow our journey on Instagram</p>
+    <p><a href="https://www.instagram.com/a_gilded_moon/" target="_blank">@a_gilded_moon</a></p>
+    <p>© 2026 Gilded Moon. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
+
